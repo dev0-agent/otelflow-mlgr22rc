@@ -7,7 +7,7 @@ It is automatically updated by dev0 as tasks are completed.
 
 ## Phase 1
 
-- [ ] ⏳ **Project Layout & Shell**
+- [x] ✅ **Project Layout & Shell**
   Create the main application shell using a Sidebar layout. Include a header for global controls (Theme toggle, Clear logs) and a main content area. Remove any default Vite/React starter boilerplate.
 
 - [ ] ⏳ **Define OTLP Data Model & Store**

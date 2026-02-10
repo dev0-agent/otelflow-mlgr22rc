@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "commitMessage": "feat: implement project layout and shell with sidebar and theme toggle
+
+- Add ThemeProvider and ThemeToggle using next-themes
+- Implement AppSidebar with OtelFlow branding and navigation
+- Create AppShell layout with header and global controls
+- Remove Vite/React starter boilerplate components and assets
+- Update App.tsx to use the new layout",
+  "prTitle": "Phase 1: Project Layout & Shell",
+  "prBody": "This PR implements the main application shell for OtelFlow. It includes a responsive sidebar for navigation and actions, a global header with theme toggling and log clearing controls, and a main content area. Starter boilerplate has been removed to provide a clean slate for the following features.",
+  "notes": "The shell is built using Shadcn UI components. Theme management is handled by `next-themes`. The layout is responsive and includes a collapsible sidebar."
+}
